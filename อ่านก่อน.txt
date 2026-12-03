@@ -1,0 +1,17 @@
+DWR007 Project Dashboard
+=========================
+วิธีเริ่มใช้งาน: ดับเบิลคลิก run_app.bat (ต้องมี Python ติดตั้งในเครื่อง)
+
+ไฟล์ที่ต้องใช้ (วางตามโครงสร้างนี้):
+  index.html          หน้าเว็บ
+  server.py           เซิร์ฟเวอร์ (ดึง Google Sheets / Excel สำรอง)
+  run_app.bat         ตัวเริ่มโปรแกรม
+  assets/geo/         ขอบเขตแผนที่ 4 ไฟล์ (provinces, regions, agencies, basins .json)
+
+ไม่บังคับ:
+  build_geo.py        ใช้สร้าง assets/geo ใหม่ เมื่อเชฟเปลี่ยนเท่านั้น
+                      (ต้อง pip install shapely pyproj และวาง DWR_5.geojson, MB_5_1.geojson ใน assets/)
+  DWR007.xlsx         Excel สำรอง วางข้าง server.py (ใช้เมื่อ Google ต่อไม่ได้)
+
+ไม่ต้องวางไฟล์เชฟต้นฉบับ (DWR_5.geojson, MB_5_1.geojson ขนาด 25 MB) ไว้ในโฟลเดอร์นี้ตอนใช้งานปกติ
+assets/data.json จะถูกสร้างอัตโนมัติ
